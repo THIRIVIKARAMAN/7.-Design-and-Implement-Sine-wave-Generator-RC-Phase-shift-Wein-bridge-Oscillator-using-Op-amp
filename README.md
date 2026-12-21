@@ -64,18 +64,18 @@ Rf = 15K *2=30KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="1600" height="1198" alt="image" src="https://github.com/user-attachments/assets/98691907-6943-4441-98c2-cbc368569b75" />
-<img width="1600" height="1510" alt="image" src="https://github.com/user-attachments/assets/d775c605-5255-4852-a8e5-d871b15f0091" />
+<img width="700" alt="exp7-rc-circuit" src="exp7-rc-circuit.jpg" />
+<img width="700" alt="exp7-wien-circuit" src="exp7-wien-circuit.jpg" />
 
 
   **MODEL GRAPH:**
-<img width="1337" height="999" alt="image" src="https://github.com/user-attachments/assets/35ae56db-acef-45d0-8a2a-b7c2e1e9021e" />
-<img width="1600" height="1091" alt="image" src="https://github.com/user-attachments/assets/f681302e-cab6-4e90-803c-f61d8cb1ca79" />
+<img width="700" alt="exp7-rc-model-graph" src="exp7-rc-model-graph.jpg" />
+<img width="700" alt="exp7-wien-model-graph" src="exp7-wien-model-graph.jpg" />
 
 
   **TABULATION:**
 <img width="1600" height="659" alt="image" src="https://github.com/user-attachments/assets/77813aa8-5c7e-401b-aa66-cb941ebe1bf4" />
-<img width="1599" height="578" alt="image" src="https://github.com/user-attachments/assets/a16acfe3-a339-402c-8fbd-d05e09be60af" />
+<img width="700" alt="exp7-wien-tabulation" src="exp7-wien-tabulation.jpg" />
 
    
 **GRAPH:**
