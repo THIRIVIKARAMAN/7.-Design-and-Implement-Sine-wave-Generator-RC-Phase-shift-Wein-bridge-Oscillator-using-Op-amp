@@ -80,7 +80,7 @@ Rf = 15K *2=30KΩ
    
 **GRAPH:**
 
-<img width="1080" height="1450" alt="image" src="https://github.com/user-attachments/assets/6ad2d32e-24c2-49b1-af2d-dc15241e0815" />
+<img width="700" alt="oscillator graph" src="image.png" />
 
 
 
